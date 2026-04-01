@@ -1,0 +1,42 @@
+.app-root {
+  min-height: 100%;
+  font-family: sans-serif;
+  background-image: linear-gradient(-225deg, #A445B2 0%, #D41872 52%, #FF0066 100%);
+  padding-bottom: 5rem;
+  color: white;
+}
+
+.app-root h1, .app-root h2 {
+  color: white;
+  text-transform: uppercase;
+  font-family: 'Staatliches', cursive;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.app-root h1 {
+  padding: 3rem 0;
+}
+
+.container {
+  display: flex;
+  gap: 1rem;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+.column {
+  background: rgba(255, 255, 255, .15);
+  border-radius: 8px;
+  padding: 1rem;
+  width: 100%;
+}
+
+.left {
+  border: 2px solid #ffa500;
+}
+
+.right {
+  border: 2px solid #a0522d;
+}

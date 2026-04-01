@@ -1,0 +1,11 @@
+.alerta-error {
+  background-color: white;
+  color: red;
+  padding: 1rem;
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: 'Staatliches', cursive;
+  margin: 1rem auto;
+  width: calc(100% - 2rem);
+}
